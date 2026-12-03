@@ -30,6 +30,10 @@ Projet de mémoire sur données synthétiques : prévision des volumes de dossie
 [Flight Delay](https://github.com/akbrejnev200-rgb/flight-delay-app) (retards aériens) ·
 [Loan Approval](https://github.com/akbrejnev200-rgb/loan-approval-app) (scoring de prêt)
 
+**Projet d'équipe :**
+[KYC AI Solutions](https://github.com/lvt1959/KYC_AI_Solutions) (4 personnes) : pipeline de vérification d'identité bancaire, de la photo du document au rapport final (classification, détection de champs, lecture de la date d'expiration, comparaison de visages, rapport par LLM).
+Ma contribution : conception et prototype de la comparaison selfie / photo d'identité (YOLO + ArcFace) et de la génération du rapport KYC par LLM (OpenRouter).
+
 ---
 
 ### Compétences
