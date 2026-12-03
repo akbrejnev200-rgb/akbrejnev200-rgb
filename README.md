@@ -3,7 +3,7 @@
 Diplômé d'un Mastère Data & Intelligence Artificielle (Bac+5).
 Deux ans d'alternance en banque de détail, sur la qualité et la performance des opérations back-office.
 
-**Je recherche un CDI de Data Scientist ou Data Analyst en Île-de-France. Disponible immédiatement.**
+**Je recherche un CDI de Data Scientist ou Data Analyst. Disponible immédiatement.**
 
 J'aime mener un projet de bout en bout : comprendre la question métier, construire le modèle,
 le déployer et documenter honnêtement ses limites.
